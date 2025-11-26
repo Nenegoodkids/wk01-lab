@@ -1,8 +1,18 @@
 # สัปดาห์ที ่ 1 - Tools & First Web Page
 
-## ไฟล์ที ่สร้าง - **index.html** - HTML structure with semantic elements - **styles.css** - CSS styling with responsive design - **script.js** - JavaScript for interactivity - **README.md** - Project documentation
+## ไฟล์ที่สร้าง
 
-## เรียนรู ้ - Tools setup (VS Code, Node.js, Git) - HTML5 structure - CSS3 styling and media queries - JavaScript DOM manipulation - Git workflow and commits
+- **index.html** - HTML structure with semantic elements
+- **styles.css** - CSS styling with responsive design
+- **script.js** - JavaScript for interactivity
+- **README.md** - Project documentation
+
+## เรียนรู ้
+
+- Tools setup (VS Code, Node.js, Git)
+- HTML5 structure - CSS3 styling and media queries
+- JavaScript DOM manipulation
+- Git workflow and commits
 
 ## Git Commits
 
